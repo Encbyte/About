@@ -8,7 +8,7 @@
 
 
 
-**GG Lua**
+**Lua**
 
 - `Encbyte`
 - `Anon·X`
