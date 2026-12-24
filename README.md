@@ -36,15 +36,18 @@
 </details>
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com?user=Encbyte&hide_border=true&background=00000000&ring=4493F8&fire=0969DA&currStreakLabel=0969DA&sideLabels=57606A&dates=8B949E&currStreakNum=0969DA&sideNums=0969DA"
-    width="420" alt="Encbyte 的连续提交" />
-  <br />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encbyte&theme=github_dark"
-    width="420" alt="Encbyte 的 GitHub 概览" />
-  <br />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Encbyte&hide_border=true&layout=compact&langs_count=8&bg_color=00000000&theme=light_github"
-    width="380" alt="Encbyte 的常用语言" />
+  <a href="https://github.com/Encbyte"><img
+      src="https://github-readme-streak-stats.herokuapp.com?user=Encbyte&hide_border=true&background=00000000&ring=4493F8&fire=0969DA&currStreakLabel=0969DA&sideLabels=57606A&dates=8B949E&currStreakNum=0969DA&sideNums=0969DA"
+      height="140" alt="Encbyte 的连续提交" /></a><a href="https://github.com/Encbyte"><img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encbyte&theme=github_dark"
+      height="140" alt="Encbyte 的 GitHub 概览" /></a><a href="https://github.com/Encbyte?tab=repositories"><picture>
+        <source
+          media="(max-width: 600px)"
+          srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Encbyte&hide_border=true&layout=compact&langs_count=4&bg_color=00000000&theme=light_github&card_width=180" />
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Encbyte&hide_border=true&layout=compact&langs_count=6&bg_color=00000000&theme=dark_github" />
+        <img
+          src="https://github-stats-extended.vercel.app/api/top-langs/?username=Encbyte&hide_border=true&layout=compact&langs_count=6&bg_color=00000000&theme=light_github"
+          height="140" alt="Encbyte 的常用语言" /></picture></a>
 </p>
