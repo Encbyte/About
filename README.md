@@ -11,8 +11,6 @@
   <a href="https://t.me/Encbyte">Telegram</a> •
   <a href="https://www.coolapk.com/u/795385">Coolapk</a>
 </p>
-## About
-
 
 > 往事随风去，深藏功与名。
 
