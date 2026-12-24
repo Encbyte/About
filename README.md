@@ -36,26 +36,15 @@
 </details>
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api?username=Encbyte&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&theme=dark_github&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR" />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api?username=Encbyte&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&theme=light_github&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR" />
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=Encbyte&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&theme=light_github&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR"
-      width="420" alt="Encbyte 的 GitHub 统计" />
-  </picture>
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Encbyte&hide_border=true&layout=compact&langs_count=8&bg_color=00000000&theme=dark_github" />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Encbyte&hide_border=true&layout=compact&langs_count=8&bg_color=00000000&theme=light_github" />
-    <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Encbyte&hide_border=true&layout=compact&langs_count=8&bg_color=00000000&theme=light_github"
-      width="380" alt="Encbyte 的常用语言" />
-  </picture>
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com?user=Encbyte&hide_border=true&background=00000000&ring=4493F8&fire=0969DA&currStreakLabel=0969DA&sideLabels=57606A&dates=8B949E&currStreakNum=0969DA&sideNums=0969DA"
+    width="420" alt="Encbyte 的连续提交" />
+  <br />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Encbyte&theme=github_dark"
+    width="420" alt="Encbyte 的 GitHub 概览" />
+  <br />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Encbyte&hide_border=true&layout=compact&langs_count=8&bg_color=00000000&theme=light_github"
+    width="380" alt="Encbyte 的常用语言" />
 </p>
